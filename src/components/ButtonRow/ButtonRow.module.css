@@ -1,2 +1,9 @@
 .buttonRow {
+  white-space: nowrap;
+  overflow: auto;
+  padding-block: 16px;
+  margin-left: -22px;
+  margin-right: -22px;
+  margin-bottom: -22px;
+  padding: 24px;
 }
